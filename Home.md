@@ -8,3 +8,4 @@ Sketches：
 ***
 
 Design Guidelines：
+* [Directory Structure](https://github.com/Genening/Yezitutor/wiki/Directory-Structure)
