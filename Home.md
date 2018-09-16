@@ -15,4 +15,4 @@ Design Guidelines：
 
 
 Divide the work:
-*[分工安排](https://github.com/Genening/Yezitutor/wiki/）
+*[分工安排]
