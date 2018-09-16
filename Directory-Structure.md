@@ -8,4 +8,4 @@
 * app.wxss - 小程序全局样式表
 * project.config.json - 开发者工具配置
 * LICENSE - MIT License
-* README
+* README.md
