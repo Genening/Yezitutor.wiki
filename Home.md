@@ -9,3 +9,10 @@ Sketches：
 
 Design Guidelines：
 * [Directory Structure](https://github.com/Genening/Yezitutor/wiki/Directory-Structure)
+
+
+***
+
+
+Divide the work:
+*[分工安排](https://github.com/Genening/Yezitutor/wiki/）
