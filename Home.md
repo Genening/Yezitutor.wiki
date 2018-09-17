@@ -10,3 +10,4 @@ Sketches：
 
 Design Guidelines：
 * [Directory Structure](https://github.com/Genening/Yezitutor/wiki/Directory-Structure)
+* [UI Design Redlines](https://github.com/Genening/Yezitutor/wiki/UI-Design-Redlines)
