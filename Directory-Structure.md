@@ -3,7 +3,7 @@
   * \Miscellaneous - 存放描述项目的杂项文件
 * \pages - 小程序页面文件
   * \home - 叶子主页
-  * \publish - 发布页
+  * \notification - 消息通知
   * \about - 关于我的
 * \res - 存放小程序素材文件
 * app.js - 小程序逻辑
